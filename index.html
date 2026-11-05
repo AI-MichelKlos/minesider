@@ -65,7 +65,7 @@ footer{margin-top:40px;font-size:12px;color:var(--ink-muted)}
     </ul>
   </section>
 
-  <footer>Opdateret 31. oktober 2026. Udarbejdet med AI (Claude) efter input fra Michel Klos. Nye repoer med GitHub Pages dukker automatisk op under "Nye sider".</footer>
+  <footer>Opdateret 5. november 2026. Udarbejdet med AI (Claude) efter input fra Michel Klos. Nye repoer med GitHub Pages dukker automatisk op under "Nye sider".</footer>
 </div>
 
 <script>
@@ -86,8 +86,8 @@ const GROUPS = [
     { t: 'Hvor er jobbene?', url: 'arbejdsmarked/jobs.html', repo: 'arbejdsmarked', d: 'Jobopslag og rekrutteringsudfordringer.' },
   ]},
   { name: 'Politik og valg', items: [
-    { t: 'Kongreskortet', url: 'usa-kongres-3d/', repo: 'usa-kongres-3d', d: 'Kort over USA\'s Kongres med æsel og elefant i tovtrækning og målinger til midtvejsvalget.' },
-    { t: 'Valg USA 2026', url: 'https://valgkort-usa-2026-michel.danske-a-kas-7580.chatgpt.site/', repo: 'usa-kongres', code: 'https://github.com/AI-MichelKlos/usa-kongres/tree/main/valg-usa-2026', label: 'ChatGPT Site', d: 'Dansk guide til midtvejsvalget med kort over Senatet, Repræsentanternes Hus og guvernørvalg samt Chicago som lokalt eksempel.' }
+    { t: 'Præsidentvalg i USA 1864-2024', url: 'potus/', repo: 'potus', d: 'Kort over, hvem der fik flest stemmer i hver delstat ved alle præsidentvalg siden 1864.' },
+    { t: 'Valg USA 2026', url: 'https://valgkort-usa-2026-michel.danske-a-kas-7580.chatgpt.site/', repo: 'USAmidtvejsvalg2026', code: 'https://github.com/AI-MichelKlos/USAmidtvejsvalg2026', label: 'ChatGPT Site', d: 'Dansk guide til midtvejsvalget med kort over Senatet, Repræsentanternes Hus og guvernørvalg samt Chicago som lokalt eksempel.' }
   ]},
   { name: 'Spil og eventyr', items: [
     { t: 'Skolen på Duevej', url: 'skolen-paa-duevej/', repo: 'skolen-paa-duevej', d: '3D-gåtur rundt på skolen. Find de 12 duer.' },
@@ -95,6 +95,7 @@ const GROUPS = [
     { t: 'Spøgelseshuset', url: 'halloween/', repo: 'halloween', d: 'Edith og Willas halloween-eventyr.' },
     { t: 'Julemissionen på Borgen', url: 'halloween/jul/', repo: 'halloween', d: 'Juleeventyr gennem 14 steder på Christiansborg.' },
     { t: 'Julens dyrevenner på Borgen', url: 'halloween/jul-dyrevenner/', repo: 'halloween', d: 'Juleeventyr med en nisse og tre dyr på Christiansborg.' },
+    { t: 'Christiansborg', url: 'christiansborg/', repo: 'christiansborg', d: '3D-gåtur rundt på Christiansborg med en kriminalgåde.' },
     { t: 'Zoo-eventyret', url: 'stjernespil/', repo: 'stjernespil', d: 'Willa finder Edith i zoologisk have.' },
     { t: 'Edith & Willas Eventyr 2.0', url: 'edith-willa-unicorn-game/', repo: 'edith-willa-unicorn-game', d: 'Enhjørninge-eventyr med regnbuer og stjerner.' },
   ]},
@@ -102,11 +103,11 @@ const GROUPS = [
     { t: 'Solformørkelses-Missionen', url: 'solformoerkelse/', repo: 'solformoerkelse', d: 'Quiz om solformørkelsen den 12. august 2026.' },
     { t: 'Forlig før daggry', url: 'dendanskemodel/', repo: 'dendanskemodel', d: 'Quiz om dansk arbejdsmarkedshistorie fra Fælleden til i dag.' },
     { t: 'Spin & Skandale: Krisemanageren', url: 'Michelsspil/spin-og-skandale/', repo: 'Michelsspil', d: '10 politiske skandaler, 10 valg.' },
-    { t: 'Blacksite Hero Arena', url: 'blacksite-hero-arena/', repo: 'blacksite-hero-arena', d: 'Taktisk 3D-skydespil i browseren.' },
   ]},
 ];
 // Repoer, der ikke skal vises under "Nye sider".
-const SKIP = ['minesider', 'danmarkskort', 'maaneforansol', 'spil'];
+// resultatmaal-akasser vises som underlink under A-kasseindsigt.
+const SKIP = ['minesider', 'danmarkskort', 'maaneforansol', 'spil', 'resultatmaal-akasser'];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 function card(it) {
